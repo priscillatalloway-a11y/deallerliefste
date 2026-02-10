@@ -1,0 +1,44 @@
+# Een simpel spelletje: Mozes leert braaf te zijn 🐑
+
+print("Welkom bij het spel: Mozes leert braaf te zijn!")
+print("Mozes is een jongetje dat elke dag keuzes moet maken.\n")
+
+punten = 0
+
+# Keuze 1
+print("Mozes ziet speelgoed op de grond liggen.")
+print("1. Hij ruimt het netjes op")
+print("2. Hij loopt er boos overheen")
+
+keuze = input("Wat kiest Mozes? (1 of 2): ")
+
+if keuze == "1":
+    print("Goed zo! Mozes is braaf 😊")
+    punten += 1
+else:
+    print("Oei, dat was niet zo netjes 😕")
+
+print("\n---\n")
+
+# Keuze 2
+print("Mozes krijgt een koekje.")
+print("1. Hij deelt het koekje met een vriendje")
+print("2. Hij eet alles zelf op")
+
+keuze = input("Wat kiest Mozes? (1 of 2): ")
+
+if keuze == "1":
+    print("Wat lief! Delen is braaf 💖")
+    punten += 1
+else:
+    print("Dat was een beetje egoïstisch 😬")
+
+print("\n---\n")
+
+# Einde
+print("Het spel is afgelopen!")
+print(f"Mozes heeft {punten} braaf-punten verdiend.")
+
+if punten == 2:
+    print("🎉 Mozes was superbraaf vandaag!")
+eli
